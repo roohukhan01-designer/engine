@@ -1,0 +1,8 @@
+{
+  "appId": "com.roohu.searchagent",
+  "appName": "Search Agent",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
